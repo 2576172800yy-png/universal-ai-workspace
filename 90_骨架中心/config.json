@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "version": "V5.0",
+  "core_skills": ["aiws-handoff", "aiws-check"],
+  "budget_warnings": {
+    "00_项目锚.md": { "lines": 80 },
+    "01_项目现状.md": { "chars": 8000, "lines": 150 },
+    "02_决策记录.md": { "chars": 12000 },
+    "03_经验沉淀.md": { "chars": 12000 },
+    "04_排错过程.md": { "chars": 60000 },
+    "area_readme_chars": 6000,
+    "handoff_lines": 60,
+    "handoff_per_day": 1,
+    "task_lines": 25
+  },
+  "default_ignore_dirs": [
+    "venv", ".venv", "node_modules", "__pycache__",
+    "dist", "build", "target", ".git", ".agents"
+  ],
+  "default_ignore_prefixes": ["pip-"]
+}

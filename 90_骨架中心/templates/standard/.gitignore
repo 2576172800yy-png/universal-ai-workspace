@@ -1,0 +1,22 @@
+# Python & 虚拟环境
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+pip-*/
+
+# 构建产物与依赖缓存
+node_modules/
+dist/
+build/
+target/
+*.egg-info/
+
+# 大体积媒体、临时文件与编辑器缓存
+*.tmp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
